@@ -1,0 +1,17 @@
+{
+  "frontend/src/index.css": "Global styles for the game — full-screen canvas layout with dark background, saffron-bordered canvas with glow, mobile control buttons, and fixed footer; removes all previous text-styling app CSS.",
+  "frontend/tailwind.config.js": "Tailwind config with OKLCH color tokens mapped to CSS variables, system-ui font, standard border radius, and accordion animations.",
+  "frontend/src/hooks/useQueries.ts": "All React Query hooks for the backend — user profile (get/register/save), listings (getAll/get/getByUser/create/update/delete), balance, trade recording, and trade history retrieval.",
+  "frontend/src/App.tsx": "Full-screen 2D top-down desi car racing game using HTML5 Canvas with START/PLAYING/GAME_OVER states, scrolling road, player movement via arrow/WASD keys, oncoming traffic spawning, AABB collision detection, live score HUD, localStorage high score, speed progression, parallax scenery, touch/mobile controls, and festive India-flag-themed Start and Game Over screens.",
+  "frontend/src/components/Navbar.tsx": "Sticky header with KnowledgeX logo image, desktop/mobile nav links, authenticated user dropdown (profile, create listing, logout), and login button with loading state.",
+  "frontend/src/components/ProfileSetupModal.tsx": "First-time login modal that prompts new users for username and bio, calls registerUser, and prevents dismissal until profile is created; uses the isFetched pattern to avoid flash.",
+  "frontend/src/components/ListingCard.tsx": "Reusable card component displaying listing title, category badge, offer/request badge, description excerpt, owner, and price; navigates to detail page on click.",
+  "frontend/src/pages/Home.tsx": "Explore page with hero banner image, real-time search input, category and type filter selects, responsive listing grid with skeleton loading, and empty states.",
+  "frontend/src/pages/ListingDetail.tsx": "Full listing detail page showing all fields, seller info, user balance, and a trade confirmation dialog; disables trade button for insufficient credits or own listings; shows success state after trade.",
+  "frontend/src/pages/CreateEditListing.tsx": "Create/edit listing form with title, description, category select, offer/request toggle, and price input; detects edit mode from route params, pre-fills existing data, and navigates to detail on success.",
+  "frontend/src/pages/UserProfile.tsx": "User profile page with avatar, editable username/bio (own profile), credit balance, tabbed listings grid with edit/delete controls, and trade history with credit direction indicators.",
+  "frontend/index.html": "HTML entry point with updated title \"Desi Racer\" and no external font imports.",
+  "frontend/src/types/game.ts": "TypeScript type definitions for the game — GameState, Rect, Vehicle, Player, TrafficType, TrafficVehicle, SceneryItem, and GameConfig interfaces.",
+  "frontend/src/utils/collision.ts": "AABB collision detection utility with a slight forgiveness margin for the game.",
+  "frontend/src/utils/localStorage.ts": "Utility functions to get and set the high score in localStorage under the key \"desiRacerHighScore\"."
+}

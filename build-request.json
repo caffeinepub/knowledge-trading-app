@@ -1,0 +1,76 @@
+{
+  "kind": "build_request",
+  "title": "Desi Cars Racing Game",
+  "projectName": "Desi Racer",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-15",
+      "text": "Replace the current App.tsx with a full-screen 2D top-down desi car racing game. The game must render on an HTML5 Canvas (or React Three Fiber canvas). The player controls a desi-themed car (e.g., Ambassador, Maruti 800, Tata Nano, auto-rickshaw) using arrow keys or WASD. The road scrolls vertically to simulate forward movement. Oncoming traffic of other desi vehicles acts as obstacles. The player must dodge traffic — collision ends the game. Display a live score (distance traveled) and a high-score tracker in localStorage. Include a Start screen and a Game Over screen with restart option. There must be no navigation bar, login, or any other UI outside the game.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "Please make an game for desi cars"
+        ]
+      },
+      "acceptanceCriteria": [
+        "The app loads directly into a full-screen game canvas with no navigation bar or unrelated UI.",
+        "A Start screen is shown on load with the game title and a 'Start' button.",
+        "The player's desi car is visible and responds to arrow keys / WASD for left/right movement.",
+        "The road scrolls downward continuously to simulate forward driving.",
+        "At least 3 distinct desi vehicle sprites (e.g., Ambassador, Maruti 800, auto-rickshaw) appear as oncoming traffic obstacles.",
+        "Colliding with an obstacle triggers the Game Over screen showing the final score.",
+        "A live score counter increments while the game is running.",
+        "High score is persisted in localStorage and displayed on the Start and Game Over screens.",
+        "The Game Over screen has a 'Play Again' button that restarts the game.",
+        "Game speed gradually increases over time to raise difficulty."
+      ]
+    },
+    {
+      "id": "REQ-16",
+      "text": "Apply a vibrant, festive desi-themed visual style to the game. Use a colorful road with lane markings inspired by South Asian highway aesthetics (bright yellows, oranges, greens). The HUD (score, high score) should use a bold, eye-catching font. The Start and Game Over screens should feature decorative elements evoking South Asian culture (e.g., rangoli-inspired borders, warm saffron/green/white color accents). Background scenery should scroll alongside the road (roadside stalls, trees, or simple silhouettes).",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "desi cars"
+        ]
+      },
+      "acceptanceCriteria": [
+        "The road uses colors and markings inspired by South Asian highway aesthetics.",
+        "The Start and Game Over screens use warm saffron, green, and white accents.",
+        "HUD text is bold and clearly legible against the game background.",
+        "Decorative desi-inspired borders or motifs appear on the Start and Game Over screens.",
+        "Background scenery (trees, stalls, or simple silhouettes) scrolls in parallax alongside the road."
+      ]
+    }
+  ],
+  "constraints": [
+    "Do not modify any files under frontend/src/hooks/ or frontend/src/main.tsx.",
+    "Do not add any backend logic — the game is entirely frontend-only.",
+    "Do not include Internet Identity login or any marketplace/knowledge-listing UI in the game."
+  ],
+  "nonGoals": [
+    "Multiplayer or networked gameplay.",
+    "Backend score persistence (localStorage only).",
+    "3D graphics — the game is 2D top-down.",
+    "In-app purchases or credit systems.",
+    "Any content from the previous text styling app or knowledge marketplace."
+  ],
+  "imageRequirements": {
+    "required": [
+      "Top-down pixel-art style illustration of a white Ambassador car viewed from above (ambassador-car.dim_64x128.png)",
+      "Top-down pixel-art style illustration of a red Maruti 800 car viewed from above (maruti800-car.dim_64x128.png)",
+      "Top-down pixel-art style illustration of a yellow auto-rickshaw viewed from above (autorickshaw.dim_64x96.png)",
+      "Top-down pixel-art style illustration of a blue Tata Nano car viewed from above (tata-nano-car.dim_64x128.png)",
+      "Seamless vertical road tile with two lanes and dashed center line in warm asphalt grey with yellow markings (road-tile.dim_256x512.png)",
+      "Decorative rangoli-inspired border pattern in saffron, green, and white on a dark background for screen overlays (rangoli-border.dim_800x600.png)"
+    ],
+    "edits": []
+  }
+}

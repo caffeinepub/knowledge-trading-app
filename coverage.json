@@ -1,0 +1,70 @@
+{
+  "kind": "coverage_report",
+  "version": "1.0",
+  "generatedAt": "2026-02-25T07:37:40.023Z",
+  "sources": {
+    "buildRequest": true,
+    "implementationPlan": true
+  },
+  "requirements": {
+    "total": 2,
+    "implemented": 2,
+    "items": [
+      {
+        "id": "REQ-15",
+        "summary": "Replace the current App.tsx with a full-screen 2D top-down desi car racing game. The game must render on an HTML5 Canvas (or React Three Fiber canvas). The player controls a desi-themed car (e.g., Ambassador, Maruti 800, Tata Nano, auto-rickshaw) using arrow keys or WASD. The road scrolls vertically to simulate forward movement. Oncoming traffic of other desi vehicles acts as obstacles. The player must dodge traffic — collision ends the game. Display a live score (distance traveled) and a high-score tracker in localStorage. Include a Start screen and a Game Over screen with restart option. There must be no navigation bar, login, or any other UI outside the game.",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/App.tsx",
+          "frontend/index.html",
+          "frontend/src/types/game.ts",
+          "frontend/src/utils/collision.ts",
+          "frontend/src/utils/localStorage.ts"
+        ],
+        "matchedFiles": [
+          "frontend/src/App.tsx",
+          "frontend/index.html",
+          "frontend/src/types/game.ts",
+          "frontend/src/utils/collision.ts",
+          "frontend/src/utils/localStorage.ts"
+        ]
+      },
+      {
+        "id": "REQ-16",
+        "summary": "Apply a vibrant, festive desi-themed visual style to the game. Use a colorful road with lane markings inspired by South Asian highway aesthetics (bright yellows, oranges, greens). The HUD (score, high score) should use a bold, eye-catching font. The Start and Game Over screens should feature decorative elements evoking South Asian culture (e.g., rangoli-inspired borders, warm saffron/green/white color accents). Background scenery should scroll alongside the road (roadside stalls, trees, or simple silhouettes).",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/App.tsx",
+          "frontend/src/index.css"
+        ],
+        "matchedFiles": [
+          "frontend/src/App.tsx",
+          "frontend/src/index.css"
+        ]
+      }
+    ]
+  },
+  "changedFiles": [
+    "build-request.json",
+    "feature_evidence.json",
+    "frontend-file-summaries.txt",
+    "frontend-implementation-plan.json",
+    "frontend/index.html",
+    "frontend/public/assets/generated/ambassador-car.dim_64x128.png",
+    "frontend/public/assets/generated/autorickshaw.dim_64x96.png",
+    "frontend/public/assets/generated/maruti800-car.dim_64x128.png",
+    "frontend/public/assets/generated/rangoli-border.dim_800x600.png",
+    "frontend/public/assets/generated/road-tile.dim_256x512.png",
+    "frontend/public/assets/generated/tata-nano-car.dim_64x128.png",
+    "frontend/src/App.tsx",
+    "frontend/src/index.css",
+    "frontend/src/types/game.ts",
+    "frontend/src/utils/collision.ts",
+    "frontend/src/utils/localStorage.ts",
+    "frontend/tailwind.config.js",
+    "project_state.json",
+    "scratch/component-selection.json",
+    "spec.md",
+    "spec_vs_diff_report.json"
+  ]
+}

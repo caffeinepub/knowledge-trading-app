@@ -1,0 +1,73 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Desi Cars Racing Game - Frontend Implementation",
+  "requirements": [
+    {
+      "id": "REQ-15",
+      "summary": "Replace App.tsx with a full-screen 2D top-down desi car racing game with HTML5 Canvas, player controls, scrolling road, oncoming traffic obstacles, collision detection, score tracking, localStorage high-score, and Start/Game Over screens",
+      "acceptanceCriteria": [
+        "The app loads directly into a full-screen game canvas with no navigation bar or unrelated UI.",
+        "A Start screen is shown on load with the game title and a 'Start' button.",
+        "The player's desi car is visible and responds to arrow keys / WASD for left/right movement.",
+        "The road scrolls downward continuously to simulate forward driving.",
+        "At least 3 distinct desi vehicle sprites (e.g., Ambassador, Maruti 800, auto-rickshaw) appear as oncoming traffic obstacles.",
+        "Colliding with an obstacle triggers the Game Over screen showing the final score.",
+        "A live score counter increments while the game is running.",
+        "High score is persisted in localStorage and displayed on the Start and Game Over screens.",
+        "The Game Over screen has a 'Play Again' button that restarts the game.",
+        "Game speed gradually increases over time to raise difficulty."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Replace the entire component with a 2D top-down racing game. Render an HTML5 Canvas that fills the viewport. Implement game states: START, PLAYING, GAME_OVER. On START screen, display the title 'Desi Racer' and a Start button. In PLAYING state, render the player's car (use frontend/public/assets/generated/tata-nano-car.dim_64x128.png), scrolling road tiles (use frontend/public/assets/generated/road-tile.dim_256x512.png), and oncoming traffic vehicles (use frontend/public/assets/generated/ambassador-car.dim_64x128.png, frontend/public/assets/generated/maruti800-car.dim_64x128.png, frontend/public/assets/generated/autorickshaw.dim_64x96.png). Handle arrow keys and WASD for left/right player movement. Continuously scroll road and traffic downward. Detect collisions between player and traffic using bounding boxes. Display live score (distance traveled) in the top-left corner. On collision, transition to GAME_OVER state. On GAME_OVER screen, show final score, high score from localStorage, and a 'Play Again' button. Increment game speed gradually over time. Store and retrieve high score using localStorage key 'desiRacerHighScore'. Remove all previous text styling UI elements."
+        },
+        {
+          "path": "frontend/index.html",
+          "operation": "modify",
+          "description": "Update the page title from 'TypeStyle — Name & Text Designer' to 'Desi Racer'. Remove all Google Fonts preload links as the game does not require external fonts."
+        },
+        {
+          "path": "frontend/src/types/game.ts",
+          "operation": "create",
+          "description": "Define TypeScript types for the game: GameState ('START' | 'PLAYING' | 'GAME_OVER'), Vehicle (x, y, width, height, speed, imageSrc), Player extends Vehicle, Traffic extends Vehicle with additional type property ('ambassador' | 'maruti800' | 'autorickshaw'), and GameConfig (playerSpeed, initialTrafficSpeed, speedIncrementRate, spawnInterval, lanePositions)."
+        },
+        {
+          "path": "frontend/src/utils/collision.ts",
+          "operation": "create",
+          "description": "Create a utility function detectCollision(rect1: {x, y, width, height}, rect2: {x, y, width, height}): boolean that returns true if two rectangular bounding boxes overlap using axis-aligned bounding box (AABB) collision detection."
+        },
+        {
+          "path": "frontend/src/utils/localStorage.ts",
+          "operation": "create",
+          "description": "Create utility functions getHighScore(): number that retrieves the high score from localStorage key 'desiRacerHighScore' (defaulting to 0), and setHighScore(score: number): void that stores a new high score in localStorage."
+        }
+      ]
+    },
+    {
+      "id": "REQ-16",
+      "summary": "Apply vibrant, festive desi-themed visual styling with colorful road aesthetics, bold HUD fonts, decorative South Asian cultural elements on screens, and parallax scrolling background scenery",
+      "acceptanceCriteria": [
+        "The road uses colors and markings inspired by South Asian highway aesthetics.",
+        "The Start and Game Over screens use warm saffron, green, and white accents.",
+        "HUD text is bold and clearly legible against the game background.",
+        "Decorative desi-inspired borders or motifs appear on the Start and Game Over screens.",
+        "Background scenery (trees, stalls, or simple silhouettes) scrolls in parallax alongside the road."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Apply desi-themed visual styling throughout the game. Use the generated rangoli border image (frontend/public/assets/generated/rangoli-border.dim_800x600.png) as a decorative overlay on the Start and Game Over screens. Style the Start and Game Over screen backgrounds with warm saffron (#FF9933), green (#138808), and white (#FFFFFF) color accents. Render HUD text (score, high score) using bold, large-sized sans-serif font (e.g., 24px bold) in white with a dark stroke or shadow for legibility. Implement parallax scrolling background scenery by rendering simple tree or stall silhouettes that scroll at a slower speed than the road. Ensure the road tiles (frontend/public/assets/generated/road-tile.dim_256x512.png) are rendered seamlessly with vibrant yellow lane markings visible."
+        },
+        {
+          "path": "frontend/src/index.css",
+          "operation": "modify",
+          "description": "Update global styles to support the game's full-screen canvas layout. Set body and #root to width: 100%, height: 100%, margin: 0, padding: 0, overflow: hidden to eliminate scrollbars and ensure the canvas fills the viewport. Remove or comment out any existing design token definitions that conflict with the game's inline canvas styling."
+        }
+      ]
+    }
+  ]
+}

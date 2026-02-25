@@ -1,0 +1,135 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 9,
+  "summary": "A simple 2D game featuring desi (South Asian) cars. The game will be built as a fun, casual driving/racing experience with desi-themed vehicles.",
+  "architectural_notes": [],
+  "known_issues": [],
+  "isFixRequest": false,
+  "imageRequirements": "## Required Images\n- Top-down pixel-art style illustration of a white Ambassador car viewed from above (ambassador-car.dim_64x128.png)\n- Top-down pixel-art style illustration of a red Maruti 800 car viewed from above (maruti800-car.dim_64x128.png)\n- Top-down pixel-art style illustration of a yellow auto-rickshaw viewed from above (autorickshaw.dim_64x96.png)\n- Top-down pixel-art style illustration of a blue Tata Nano car viewed from above (tata-nano-car.dim_64x128.png)\n- Seamless vertical road tile with two lanes and dashed center line in warm asphalt grey with yellow markings (road-tile.dim_256x512.png)\n- Decorative rangoli-inspired border pattern in saffron, green, and white on a dark background for screen overlays (rangoli-border.dim_800x600.png)",
+  "existing_features": [
+    {
+      "id": "feature-build-a-home-explore-page-that-displays-all-knowledge-listings-in-a-responsive-card-grid-each-card-shows-the-listing-title-category-badge-type-offer-or-request-price-in-credits-and-the-seller-s-username-include-a-search-bar-to-filter-listings-by-keyword-and-a-category-filter-dropdown-selecting-a-card-navigates-to-the-listing-detail-page",
+      "title": "Build a Home/Explore page that displays all knowledge listings in a responsive card grid. Each card shows the listing title, category badge, type (Offer or Request), price in credits, and the seller's username. Include a search bar to filter listings by keyword and a category filter dropdown. Selecting a card navigates to the Listing Detail page.",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-build-a-listing-detail-page-that-shows-full-listing-information-title-description-category-type-price-seller-profile-summary-include-a-trade-accept-button-that-triggers-a-credit-transfer-from-the-logged-in-user-to-the-seller-and-records-the-trade-show-the-current-user-s-credit-balance-on-this-page",
+      "title": "Build a Listing Detail page that shows full listing information (title, description, category, type, price, seller profile summary). Include a 'Trade / Accept' button that triggers a credit transfer from the logged-in user to the seller and records the trade. Show the current user's credit balance on this page.",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-build-a-create-edit-listing-page-with-a-form-containing-fields-title-description-category-dropdown-with-preset-categories-technology-science-arts-business-languages-fitness-other-type-offer-or-request-toggle-and-price-in-credits-submitting-creates-or-updates-the-listing-in-the-backend",
+      "title": "Build a Create / Edit Listing page with a form containing fields: title, description, category (dropdown with preset categories: Technology, Science, Arts, Business, Languages, Fitness, Other), type (Offer or Request toggle), and price in credits. Submitting creates or updates the listing in the backend.",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-build-a-user-profile-page-that-displays-the-user-s-username-bio-credit-balance-their-posted-listings-both-offers-and-requests-and-a-trade-history-list-allow-the-logged-in-user-to-edit-their-own-username-and-bio-via-an-inline-edit-form",
+      "title": "Build a User Profile page that displays the user's username, bio, credit balance, their posted listings (both offers and requests), and a trade history list. Allow the logged-in user to edit their own username and bio via an inline edit form.",
+      "reqIds": [
+        "REQ-6"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-integrate-internet-identity-authentication-gate-listing-creation-trading-and-profile-editing-behind-authentication-show-a-login-button-in-the-navigation-bar-when-unauthenticated-and-the-user-s-username-with-a-logout-option-when-authenticated-on-first-login-prompt-the-user-to-complete-their-profile-username-bio",
+      "title": "Integrate Internet Identity authentication. Gate listing creation, trading, and profile editing behind authentication. Show a Login button in the navigation bar when unauthenticated and the user's username with a Logout option when authenticated. On first login, prompt the user to complete their profile (username, bio).",
+      "reqIds": [
+        "REQ-7"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-apply-a-cohesive-visual-theme-across-the-entire-application-use-a-warm-amber-and-deep-charcoal-color-palette-evoking-a-scholarly-marketplace-with-serif-inspired-headings-paired-with-clean-sans-serif-body-text-generous-card-layouts-with-subtle-paper-texture-style-shadows-and-gold-accent-highlights-on-interactive-elements-enforce-this-theme-consistently-across-all-pages-and-components",
+      "title": "Apply a cohesive visual theme across the entire application: use a warm amber and deep charcoal color palette evoking a scholarly marketplace, with serif-inspired headings paired with clean sans-serif body text, generous card layouts with subtle paper-texture-style shadows, and gold accent highlights on interactive elements. Enforce this theme consistently across all pages and components.",
+      "reqIds": [
+        "REQ-8"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-render-the-generated-static-assets-hero-banner-and-logo-from-frontend-public-assets-generated-and-display-the-logo-in-the-top-navigation-bar-and-the-hero-banner-on-the-home-page-above-the-listing-grid",
+      "title": "Render the generated static assets (hero banner and logo) from frontend/public/assets/generated and display the logo in the top navigation bar and the hero banner on the Home page above the listing grid.",
+      "reqIds": [
+        "REQ-9"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-replace-the-entire-app-ui-with-a-single-full-screen-page-that-displays-only-the-name-kushagra-centered-both-vertically-and-horizontally-there-must-be-no-navigation-bar-buttons-links-modals-or-any-other-interactive-or-informational-elements-the-name-should-render-immediately-when-the-app-loads-without-any-loading-states-or-authentication-gates",
+      "title": "Replace the entire app UI with a single full-screen page that displays only the name 'KUSHAGRA' centered both vertically and horizontally. There must be no navigation bar, buttons, links, modals, or any other interactive or informational elements. The name should render immediately when the app loads without any loading states or authentication gates.",
+      "reqIds": [
+        "REQ-10"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-style-the-kushagra-text-with-a-visually-striking-typographic-treatment-use-a-large-bold-elegant-serif-or-display-font-with-a-glowing-or-metallic-gold-amber-letter-effect-subtle-letter-spacing-and-an-animated-entrance-e-g-fade-in-or-gentle-scale-up-on-load-the-background-must-be-a-modern-dark-atmospheric-design-such-as-a-deep-space-gradient-animated-particle-field-or-abstract-geometric-dark-canvas-to-make-the-centered-name-stand-out-dramatically",
+      "title": "Style the 'KUSHAGRA' text with a visually striking typographic treatment: use a large, bold, elegant serif or display font with a glowing or metallic gold/amber letter effect, subtle letter-spacing, and an animated entrance (e.g., fade-in or gentle scale-up on load). The background must be a modern, dark, atmospheric design — such as a deep space gradient, animated particle field, or abstract geometric dark canvas — to make the centered name stand out dramatically.",
+      "reqIds": [
+        "REQ-11"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-replace-the-current-app-tsx-with-a-single-screen-text-styling-app-the-screen-must-contain-1-a-centered-text-input-box-at-the-top-where-the-user-can-type-any-name-or-word-2-a-live-preview-area-below-the-input-that-instantly-renders-the-typed-text-in-the-currently-selected-font-style-as-the-user-types-no-submit-button-needed-and-3-a-row-of-font-style-selector-buttons-chips-below-or-above-the-preview-there-must-be-no-navigation-bar-login-ads-or-any-other-ui-elements-beyond-these-three-elements",
+      "title": "Replace the current App.tsx with a single-screen text styling app. The screen must contain: (1) a centered text input box at the top where the user can type any name or word, (2) a live preview area below the input that instantly renders the typed text in the currently selected font style as the user types (no submit button needed), and (3) a row of font style selector buttons/chips below or above the preview. There must be no navigation bar, login, ads, or any other UI elements beyond these three elements.",
+      "reqIds": [
+        "REQ-12"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-at-least-5-distinct-professional-font-style-options-for-the-live-preview-sourced-from-google-fonts-include-one-font-from-each-of-these-categories-1-modern-sans-serif-e-g-montserrat-or-raleway-2-elegant-serif-e-g-playfair-display-or-cormorant-garamond-3-bold-display-e-g-anton-or-bebas-neue-4-signature-script-e-g-great-vibes-or-dancing-script-and-5-geometric-tech-e-g-orbitron-or-exo-2-each-font-selector-chip-must-display-its-own-name-rendered-in-that-font-the-selected-font-is-applied-to-the-large-preview-text",
+      "title": "Implement at least 5 distinct professional font style options for the live preview, sourced from Google Fonts. Include one font from each of these categories: (1) Modern sans-serif (e.g., Montserrat or Raleway), (2) Elegant serif (e.g., Playfair Display or Cormorant Garamond), (3) Bold display (e.g., Anton or Bebas Neue), (4) Signature/script (e.g., Great Vibes or Dancing Script), and (5) Geometric/tech (e.g., Orbitron or Exo 2). Each font selector chip must display its own name rendered in that font. The selected font is applied to the large preview text.",
+      "reqIds": [
+        "REQ-13"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-apply-a-minimal-clean-visual-design-to-the-app-provide-both-a-light-mode-and-a-dark-mode-background-that-the-user-can-toggle-with-a-single-icon-button-sun-moon-in-light-mode-use-an-off-white-or-soft-grey-background-with-dark-text-in-dark-mode-use-a-deep-neutral-near-black-or-very-dark-grey-background-with-light-text-the-preview-text-should-be-large-e-g-clamp-between-2rem-and-6rem-based-on-text-length-centered-and-visually-prominent-font-selector-chips-should-have-a-subtle-active-selected-highlight-overall-aesthetic-should-feel-premium-and-beginner-friendly",
+      "title": "Apply a minimal, clean visual design to the app. Provide both a light mode and a dark mode background that the user can toggle with a single icon button (sun/moon). In light mode: use an off-white or soft-grey background with dark text. In dark mode: use a deep neutral (near-black or very dark grey) background with light text. The preview text should be large (e.g., clamp between 2rem and 6rem based on text length), centered, and visually prominent. Font selector chips should have a subtle active/selected highlight. Overall aesthetic should feel premium and beginner-friendly.",
+      "reqIds": [
+        "REQ-14"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-replace-the-current-app-tsx-with-a-full-screen-2d-top-down-desi-car-racing-game-the-game-must-render-on-an-html5-canvas-or-react-three-fiber-canvas-the-player-controls-a-desi-themed-car-e-g-ambassador-maruti-800-tata-nano-auto-rickshaw-using-arrow-keys-or-wasd-the-road-scrolls-vertically-to-simulate-forward-movement-oncoming-traffic-of-other-desi-vehicles-acts-as-obstacles-the-player-must-dodge-traffic-collision-ends-the-game-display-a-live-score-distance-traveled-and-a-high-score-tracker-in-localstorage-include-a-start-screen-and-a-game-over-screen-with-restart-option-there-must-be-no-navigation-bar-login-or-any-other-ui-outside-the-game",
+      "title": "Replace the current App.tsx with a full-screen 2D top-down desi car racing game. The game must render on an HTML5 Canvas (or React Three Fiber canvas). The player controls a desi-themed car (e.g., Ambassador, Maruti 800, Tata Nano, auto-rickshaw) using arrow keys or WASD. The road scrolls vertically to simulate forward movement. Oncoming traffic of other desi vehicles acts as obstacles. The player must dodge traffic — collision ends the game. Display a live score (distance traveled) and a high-score tracker in localStorage. Include a Start screen and a Game Over screen with restart option. There must be no navigation bar, login, or any other UI outside the game.",
+      "reqIds": [
+        "REQ-15"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-apply-a-vibrant-festive-desi-themed-visual-style-to-the-game-use-a-colorful-road-with-lane-markings-inspired-by-south-asian-highway-aesthetics-bright-yellows-oranges-greens-the-hud-score-high-score-should-use-a-bold-eye-catching-font-the-start-and-game-over-screens-should-feature-decorative-elements-evoking-south-asian-culture-e-g-rangoli-inspired-borders-warm-saffron-green-white-color-accents-background-scenery-should-scroll-alongside-the-road-roadside-stalls-trees-or-simple-silhouettes",
+      "title": "Apply a vibrant, festive desi-themed visual style to the game. Use a colorful road with lane markings inspired by South Asian highway aesthetics (bright yellows, oranges, greens). The HUD (score, high score) should use a bold, eye-catching font. The Start and Game Over screens should feature decorative elements evoking South Asian culture (e.g., rangoli-inspired borders, warm saffron/green/white color accents). Background scenery should scroll alongside the road (roadside stalls, trees, or simple silhouettes).",
+      "reqIds": [
+        "REQ-16"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-4",
+      "summary": "Build a game featuring desi (South Asian) cars",
+      "reqIds": [],
+      "status": "pending"
+    }
+  ],
+  "gameProjectType": "2d",
+  "projectName": "Knowledge Trading App",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}

@@ -1,0 +1,48 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-replace-the-current-app-tsx-with-a-full-screen-2d-top-down-desi-car-racing-game-the-game-must-render-on-an-html5-canvas-or-react-three-fiber-canvas-the-player-controls-a-desi-themed-car-e-g-ambassador-maruti-800-tata-nano-auto-rickshaw-using-arrow-keys-or-wasd-the-road-scrolls-vertically-to-simulate-forward-movement-oncoming-traffic-of-other-desi-vehicles-acts-as-obstacles-the-player-must-dodge-traffic-collision-ends-the-game-display-a-live-score-distance-traveled-and-a-high-score-tracker-in-localstorage-include-a-start-screen-and-a-game-over-screen-with-restart-option-there-must-be-no-navigation-bar-login-or-any-other-ui-outside-the-game",
+      "featureTitle": "Replace the current App.tsx with a full-screen 2D top-down desi car racing game. The game must render on an HTML5 Canvas (or React Three Fiber canvas). The player controls a desi-themed car (e.g., Ambassador, Maruti 800, Tata Nano, auto-rickshaw) using arrow keys or WASD. The road scrolls vertically to simulate forward movement. Oncoming traffic of other desi vehicles acts as obstacles. The player must dodge traffic — collision ends the game. Display a live score (distance traveled) and a high-score tracker in localStorage. Include a Start screen and a Game Over screen with restart option. There must be no navigation bar, login, or any other UI outside the game.",
+      "files": [
+        "frontend/index.html",
+        "frontend/src/App.tsx",
+        "frontend/src/types/game.ts",
+        "frontend/src/utils/collision.ts",
+        "frontend/src/utils/localStorage.ts"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-15"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-apply-a-vibrant-festive-desi-themed-visual-style-to-the-game-use-a-colorful-road-with-lane-markings-inspired-by-south-asian-highway-aesthetics-bright-yellows-oranges-greens-the-hud-score-high-score-should-use-a-bold-eye-catching-font-the-start-and-game-over-screens-should-feature-decorative-elements-evoking-south-asian-culture-e-g-rangoli-inspired-borders-warm-saffron-green-white-color-accents-background-scenery-should-scroll-alongside-the-road-roadside-stalls-trees-or-simple-silhouettes",
+      "featureTitle": "Apply a vibrant, festive desi-themed visual style to the game. Use a colorful road with lane markings inspired by South Asian highway aesthetics (bright yellows, oranges, greens). The HUD (score, high score) should use a bold, eye-catching font. The Start and Game Over screens should feature decorative elements evoking South Asian culture (e.g., rangoli-inspired borders, warm saffron/green/white color accents). Background scenery should scroll alongside the road (roadside stalls, trees, or simple silhouettes).",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/index.css"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-16"
+      ],
+      "confidence": "high"
+    }
+  ]
+}
